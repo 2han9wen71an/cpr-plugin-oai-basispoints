@@ -1,6 +1,6 @@
 [package]
 name = "cpr-plugin-oai-basispoints"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 publish = false
@@ -15,7 +15,7 @@ name = "middleware_wire"
 path = "tests/middleware_wire.rs"
 
 [dependencies]
-gateway-plugin-sdk = { git = "https://github.com/zyycn/codex-proxy-rs.git", rev = "e30aad475560b94db2d999e2251d180e45d52671", features = ["io"] }
+gateway-plugin-sdk = { git = "https://github.com/zyycn/codex-proxy-rs.git", rev = "79407358668e35de0bee1957c33c7d8c970d2eef", features = ["io"] }
 serde = { version = "1.0.228", features = ["derive"] }
 serde_json = "1.0.150"
 sha1 = "0.10.6"
